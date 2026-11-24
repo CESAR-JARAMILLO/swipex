@@ -183,9 +183,49 @@
 
   // --- Analytics events (GA4). No video_play or generate_lead. ---
   function trackEvent(name, params) {
-    if (typeof window.gtag !== "function") return;
-    if (params) window.gtag("event", name, params);
-    else window.gtag("event", name);
+    if (typeof window.gtag !== "function") return false;
+    window.gtag("event", name, params || {});
+    return true;
+  }
+
+  // Same-tab review links unload the page before gtag can send. Hold the
+  // navigation until the hit is queued, and leave anyway if Analytics is blocked.
+  function trackBookingClick(event, link) {
+    var url = link.href || link.getAttribute("href");
+    if (!url) return;
+
+    var openInPlace = event.button === 0 &&
+      !event.metaKey &&
+      !event.ctrlKey &&
+      !event.shiftKey &&
+      !event.altKey &&
+      link.getAttribute("target") !== "_blank" &&
+      !event.defaultPrevented;
+
+    if (!openInPlace || typeof window.gtag !== "function") {
+      trackEvent("booking_click", {
+        link_url: url,
+        transport_type: "beacon",
+      });
+      return;
+    }
+
+    event.preventDefault();
+
+    var went = false;
+    function go() {
+      if (went) return;
+      went = true;
+      window.location.assign(url);
+    }
+
+    window.gtag("event", "booking_click", {
+      link_url: url,
+      transport_type: "beacon",
+      event_callback: go,
+      event_timeout: 1500,
+    });
+    window.setTimeout(go, 1500);
   }
 
   function initAnalytics() {
@@ -194,7 +234,7 @@
 
       var booking = event.target.closest("[data-booking-url]");
       if (booking) {
-        trackEvent("booking_click");
+        trackBookingClick(event, booking);
         return;
       }
 

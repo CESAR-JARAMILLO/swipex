@@ -24,7 +24,7 @@ Verticals in scope: restaurants, salons/barbers, auto shops, retail, contractors
 
 **Secondary regional relevance:** San Bernardino County / Inland Empire (mentioned only as supporting context; not city-page expansion yet)
 
-**Future expansion:** Only into cities SwipeX genuinely serves (candidates if verified: Rialto, Colton, Redlands, Fontana, Riverside, Ontario). No doorway pages; each market needs real service proof and unique content.
+**Future expansion:** Only into cities SwipeX genuinely serves (candidates if verified: Rialto, Colton, Redlands, Fontana, Riverside, Ontario). No doorway pages; each market needs real service proof and unique content. The dated sequence for those pages, the guides, and the lead work is in `GROWTH.md`. That file does not publish anything by itself.
 
 ## Primary Conversion
 
@@ -365,6 +365,8 @@ All theme controls live in `scss/_variables.scss`. Significant visual changes sh
 
 **Do not publish unfinished entity facts.** Phone and email are omitted, not replaced. Pending FAQ notes and placeholder testimonials must not ship. Once call length, what to bring, and who the owner meets are known, add a short factual block in HTML: what SwipeX is, what the review includes, where it operates, and how to book. That is the useful answer-engine improvement. No extra schema until those facts are verified.
 
+The page and guide sequence that gives answer engines something citable is in `GROWTH.md`: an About page, a statement-review page, a San Bernardino merchant-services page, then guides that each answer one owner question. Publish those only after the facts they depend on are confirmed.
+
 ## Claims / Compliance
 
 | Status | Item |
@@ -415,7 +417,7 @@ All theme controls live in `scss/_variables.scss`. Significant visual changes sh
 
 Google Analytics 4 is on `index.html`, `privacy.html`, and `terms.html`. Measurement ID: `G-LDMKLF3QVM`. One official `gtag.js` tag per page. No Tag Manager container, no ad pixel, and no consent banner. The banner stays off unless a later decision requires one. `privacy.html` discloses the tag. A lawyer has not reviewed that page.
 
-**Primary conversion:** `booking_click`, the outbound click to the real scheduler URL (request a processing-cost / savings analysis). Mark that event as the GA4 key event once a hit arrives in the property. Realtime confirmation is still open.
+**Primary conversion:** `booking_click`, the outbound click to the real scheduler URL (request a processing-cost / savings analysis). A same-tab click sends the hit with `transport_type: beacon`, then opens Calendly from the tag callback. A 1.5 second fallback still opens Calendly if the tag never answers. Command-clicks, a new tab, and a missing `gtag` leave the link alone. Mark that event as the GA4 key event once a hit arrives in the property. Realtime confirmation is still open.
 
 `generate_lead` is not a launch event. Use it only after a thank-you URL or a confirmed completion exists, and then make that the key event instead of counting both.
 
@@ -425,7 +427,7 @@ Google Analytics 4 is on `index.html`, `privacy.html`, and `terms.html`. Measure
 |---|---|---|
 | `page_view` | GA4 default | Baseline |
 | `cta_click` | “Use my own numbers” only. `location`: `problem`. Scrolls to `#savings`. | Diagnostic. Not the conversion. Do not also fire `booking_click`. |
-| `booking_click` | Click on a review CTA: hero, nav, calculator, how it works, `#book`, final CTA, sticky bar, or footer. One event per click. URL: `https://calendly.com/vicbarrios24/30min`. | Launch key event |
+| `booking_click` | Click on a review CTA: hero, nav, calculator, how it works, `#book`, final CTA, sticky bar, or footer. One event per click. URL: `https://calendly.com/vicbarrios24/30min`. Same-tab clicks wait for the beacon, then navigate. | Launch key event |
 | `calculator_use` | Once per page view, after the visitor changes an input and a result is shown | Diagnostic. Do not fire on every keystroke. |
 | `video_play` | Real video ID loads a player | Diagnostic. Do not wire while the ID is still a placeholder. |
 | `generate_lead` | Thank-you page or confirmed scheduler completion | Later key event. Not at launch. |
@@ -501,7 +503,7 @@ Set a minimum volume when the business knows it. Until then, the volume range is
 
 **Local growth.** Objective: be a credible San Bernardino option in maps and organic results. Tasks: consistent NAP, GBP if eligible, one verified merchant result, citations and chamber listings after NAP is stable, FAQPage schema only after answers are real. Success: the site, GBP, and citations show the same name, phone, and area.
 
-**Expansion.** Objective: a clearer offer, then nearby markets SwipeX actually serves. Tasks: program-model copy, savings math only if the model supports it, video, statement upload, CRM, paid search, then a city page only with proof. Success: a verified offer and at least one real local result before any new market page.
+**Expansion.** Objective: a clearer offer, then nearby markets SwipeX actually serves. Tasks: program-model copy, savings math only if the model supports it, video, statement upload, CRM, paid search, then a city page only with proof. Success: a verified offer and at least one real local result before any new market page. Dates, page order, guide titles, and the lead work around those pages are in `GROWTH.md`.
 
 ## Implementation Workflow
 
@@ -528,7 +530,7 @@ See **CRO Strategy** for the flow, lead-quality rules, and phases. See **Impleme
 
 ## Next Steps
 
-Do these first. Later phases are in **CRO Strategy**. Do not expand into multi-city SEO, CRM, ads, or a framework. When `IMPLEMENTATION.md` is present, carry out the launch work from its first relevant unchecked task, and check tasks off there only after verification. The list below stays the permanent sequence.
+Do these first. Later phases are in **CRO Strategy**. The dated expansion plan is `GROWTH.md`. It sequences new pages, guides, local profiles, and outreach. It does not allow doorway pages, unverified claims, ads before a working booking path, a CRM, or a new framework. When `IMPLEMENTATION.md` is present, carry out the launch work from its first relevant unchecked task, and check tasks off there only after verification. The list below stays the permanent sequence.
 
 1. Write down the remaining facts for a real review: who the merchant talks to, and what they receive. Call length is 30 minutes. Phone and email are omitted. “No-obligation” means no duty to switch, not a free review.
 2. Unfinished public content is off the homepage: no placeholder phone or email, no hero video placeholder, and no temporary proof cards. The live proof cards are Mendoza's Feed and Supply and Barber & Beauty Salon. The Socorrito Store quote is off the page. `privacy.html` and `terms.html` describe the current website. Unanswered FAQ items are already off the page.
@@ -775,7 +777,7 @@ Preserve existing patterns: skip link, landmarks, one H1, native controls, `:foc
 - Hide sticky CTA when booking section is in view (minor UX polish)
 - Chamber / citation builds after NAP lock
 - Ad pixels / CRM (only after launch measurement is stable)
-- Nearby-city pages only after San Bernardino proof + real service coverage
+- Nearby-city pages only after San Bernardino proof + real service coverage. Order, gates, and dates are in `GROWTH.md`.
 
 ## Decisions
 
@@ -867,6 +869,8 @@ Ranked by impact on whether a business owner will book a qualified review.
 
 ## Change Log
 
+- **2026-11-24** - `booking_click` now sends on a beacon and holds a same-tab review click until the hit is queued, or 1.5 seconds, before opening Calendly. The link still works when `gtag` is missing.
+- **2026-11-20** - Added `GROWTH.md`, a dated plan for search, answer-engine discovery, and lead generation. No site code changed. Geographic Strategy, AI Search, CRO expansion, Next Steps, and Backlog now point at that file.
 - **2026-11-19** - Shortened both merchant quotes so the result is the first line. Each card labels the business type with San Bernardino. The quotation mark is a small accent.
 - **2026-11-19** - Replaced the Socorrito Store quote with client-supplied quotes from Mendoza's Feed and Supply and Barber & Beauty Salon, both in San Bernardino, CA. Cash discount and “no hidden fees” stay inside the quotes.
 - **2026-11-18** - Netlify publishes `site/`, built by `npm run build`. That folder is the public HTML, crawl files, compressed CSS, `js/main.js`, and the logo and favicon files. `404.html` is included and uses `noindex`. `netlify.toml` 301s `swipexthefee.com` to `https://www.swipexthefee.com`. The Netlify site and public DNS are not connected yet.

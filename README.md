@@ -57,6 +57,8 @@ Netlify publishes `site/`, not the repo root. That folder has `index.html`, `pri
 ├── package.json
 ├── README.md
 ├── PROJECT.md
+├── GROWTH.md
+├── BILLING.md
 ├── .gitignore
 ├── assets/
 │   ├── images/
@@ -92,3 +94,5 @@ Edit `scss/_variables.scss` to change brand colors, typography, spacing, radii, 
 ## Project documentation
 
 `PROJECT.md` is the living source of truth for business context, messaging, conversion goals, technical decisions, and open questions. Read it before meaningful changes, and update it when those changes affect permanent project decisions. For launch work, also read `IMPLEMENTATION.md` if that local file is present. Keep temporary launch progress there. It is gitignored and may be absent from a clone.
+
+`GROWTH.md` is the dated plan for later pages, guides, local profiles, and lead generation. It does not change the live site. `BILLING.md` records the launch fee and is not part of the published site.

@@ -7,8 +7,5 @@ node_modules/
 .vscode/
 *.swp
 *~
-IMPLEMENTATION.md
-GROWTH.md
 BILLING.md
-ONBOARDING_ASSESSMENT.md
 site/

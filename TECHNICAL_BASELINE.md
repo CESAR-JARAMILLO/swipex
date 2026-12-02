@@ -4,7 +4,7 @@ Non-destructive assessment of production `https://www.swipexthefee.com` and loca
 
 **Source of truth used:** `PROJECT.md`, `README.md`, live HTML/JS, `netlify.toml`.
 
-**Doc availability note for the board:** On this branch / current `main` tip (`fca054b`), `GROWTH.md`, `ONBOARDING_ASSESSMENT.md`, and `IMPLEMENTATION.md` are **not present** in the tree. `.gitignore` no longer excludes them, but the files themselves were not re-added after the earlier removal commit. `BILLING.md` remains gitignored (expected). Dan: please restore those three docs on `main` (or confirm they stay local-only) so employee worktrees match onboarding instructions.
+**Doc availability note:** `GROWTH.md`, `ONBOARDING_ASSESSMENT.md`, and `IMPLEMENTATION.md` are versioned on `main` and present in employee worktrees. `BILLING.md` remains gitignored (expected — local launch billing notes only).
 
 ---
 
@@ -99,7 +99,7 @@ npm run build
 
 ## 5. Risks, blockers, and board/client input
 
-1. **Missing shared docs on `main`:** `GROWTH.md`, `ONBOARDING_ASSESSMENT.md`, `IMPLEMENTATION.md` unavailable in this worktree — board should restore or clarify.
+1. **Shared docs restored:** `GROWTH.md`, `ONBOARDING_ASSESSMENT.md`, and `IMPLEMENTATION.md` are on `main` (resolved).
 2. **Measurement unverified:** Do not treat indexing or conversion as proven until GA4 + GSC baselines are confirmed from the live accounts.
 3. **Completed booking ≠ `booking_click`:** Clicks are instrumented; confirmed bookings are not. See `BOOKING_TRACKING_OPTIONS.md`.
 4. **Logo aspect-ratio nit:** Minor Best Practices deduction; optional CSS/intrinsic dimension fix later.

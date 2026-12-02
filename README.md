@@ -93,6 +93,14 @@ Edit `scss/_variables.scss` to change brand colors, typography, spacing, radii, 
 
 ## Project documentation
 
-`PROJECT.md` is the living source of truth for business context, messaging, conversion goals, technical decisions, and open questions. Read it before meaningful changes, and update it when those changes affect permanent project decisions. For launch work, also read `IMPLEMENTATION.md` if that local file is present. Keep temporary launch progress there. It is gitignored and may be absent from a clone.
+`PROJECT.md` is the living source of truth for business context, messaging, conversion goals, technical decisions, and open questions. Read it before meaningful changes, and update it when those changes affect permanent project decisions.
 
-`GROWTH.md` is the dated plan for later pages, guides, local profiles, and lead generation. It does not change the live site. `BILLING.md` records the launch fee and is not part of the published site.
+`IMPLEMENTATION.md` is the versioned launch checklist and post-launch status record (not gitignored). Keep historical phase checkboxes; update Current Status when permanent launch facts change.
+
+`AGENTS.md` is the shared operating policy for humans and AI agents (stack, claims, analytics, workflow). Follow it with `PROJECT.md`.
+
+`GROWTH.md` is the dated expansion sequence for later pages, guides, local profiles, and lead generation. It does not override `PROJECT.md` and does not change the live site by itself.
+
+Coordination docs: `EXECUTION_BACKLOG.md` (prioritized execution) and `PHASE1_DELIVERABLES.md` (Phase 1 draft/planning package index). Use these before commissioning new research or assessments.
+
+`BILLING.md` records local launch billing notes. It stays gitignored and is not part of the published site.

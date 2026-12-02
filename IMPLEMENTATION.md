@@ -25,13 +25,13 @@ Work from the first relevant unchecked task. Phases 0 through 9 are pre-launch. 
 
 ## Current Status
 
-**Not ready to launch or to submit to Google.**
+**Site is live** at `https://www.swipexthefee.com` (apex 301s to www). Launch HTML/CSS/JS, Calendly review CTAs (same tab), crawl files, and preferred-origin canonicals are in production. Non-destructive verification is recorded in `TECHNICAL_BASELINE.md` (2026-12-01): Lighthouse mobile/desktop met the PROJECT.md 90+ category targets on that run; redirects, robots, sitemap, 404 `noindex`, calculator math, and same-tab booking CTA smoke passed.
 
-The page structure, compiled CSS, and crawlable HTML are in place. Review buttons open Calendly. The homepage has no placeholder phone, email, or temporary proof cards. A completed phone booking is not verified yet. Canonical, Open Graph, Twitter, and schema URLs use `https://www.swipexthefee.com/`. Share image tags are removed. `robots.txt` and `sitemap.xml` are in the repo. The legal pages have matching canonical tags.
+Historical phase checkboxes below remain the launch record — do not rewrite them as if pre-launch work is still pending. Do **not** mark the following verified without live-account evidence: GA4 Realtime / key-event configuration, GSC indexing or sitemap submission, or a completed test booking.
 
-**Biggest blocker:** public DNS is not connected. The preferred origin is `https://www.swipexthefee.com`. The apex will redirect to `www`. Homepage canonical, Open Graph, Twitter, and schema URLs now use that origin. Share image tags are removed because no image exists.
+**Post-launch note (board 2026-12-02):** Thank-you / `generate_lead` completed-booking tracking and detailed GA4/GSC performance analysis are deferred. Keep existing instrumentation (`booking_click`, `cta_click`, `calculator_use`). Growth priority is website expansion and credibility; specific page builds still need board authorization.
 
-**Next action:** create the Netlify site from the GitHub repo and add `swipexthefee.com` without changing public DNS. In the Netlify UI, set the primary domain to `www.swipexthefee.com` and turn on Force HTTPS. Still open: a consent-banner yes or no, the Search Console account, the Calendly qualifying questions, a real phone booking, and the Socorrito quote approval. The GA4 tag `G-LDMKLF3QVM` is on the public pages. Realtime and marking `booking_click` as the key event stay open until a hit arrives. Do not point public DNS until the launch checks pass.
+**Still open / unverified:** consent-banner decision; GA4 Realtime + marking `booking_click` as a key event; Search Console coverage; Calendly qualifying questions; completed booking path; open client facts in `PROJECT.md`.
 
 ## Phase 0: Required Client Information
 

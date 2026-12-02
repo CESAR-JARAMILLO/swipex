@@ -7,7 +7,7 @@
 About SwipeX | Merchant Cost Reviews in San Bernardino
 
 ## Proposed meta description
-SwipeX helps San Bernardino-area merchants understand credit card processing costs. Meet the team behind the 30-minute statement review and book a no-obligation look at your fees.
+SwipeX helps San Bernardino-area merchants understand credit card processing costs. Learn how the 30-minute statement review works and book a no-obligation look at your fees.
 
 ## H1
 About SwipeX

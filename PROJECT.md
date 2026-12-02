@@ -2,7 +2,7 @@
 
 Lightweight lead-generation landing page for a payment-processing sales business. Static HTML + SCSS + vanilla JS. Primary goal: convert business owners into booked savings-analysis calls.
 
-Launch execution order lives in `IMPLEMENTATION.md` when that local file is present. See **Implementation Workflow**. This file remains the source of truth without it.
+Launch history and checklist detail live in `IMPLEMENTATION.md`. Post-launch execution order lives in `EXECUTION_BACKLOG.md`. Shared agent policy is `AGENTS.md`. See **Implementation Workflow**. This file remains the source of truth for permanent business and technical decisions.
 
 ## Business
 
@@ -507,38 +507,38 @@ Set a minimum volume when the business knows it. Until then, the volume range is
 
 ## Implementation Workflow
 
-`PROJECT.md` is the permanent project source of truth. `IMPLEMENTATION.md` is the local active implementation checklist for launch work. It is intentionally excluded from Git, so a fresh clone will not have it.
+`PROJECT.md` is the permanent project source of truth. `IMPLEMENTATION.md` is the versioned launch checklist (historical + remaining open items). `EXECUTION_BACKLOG.md` is the post-launch prioritized backlog. `AGENTS.md` is shared operating policy.
 
-Agents doing launch-related work should read, when the files are available:
+Agents doing growth or implementation work should read:
 
 1. `PROJECT.md`
-2. `IMPLEMENTATION.md`, if it is present
+2. `EXECUTION_BACKLOG.md` for current priorities
+3. `IMPLEMENTATION.md` for launch-history checkboxes and remaining open launch items
+4. `AGENTS.md` before executing changes
 
-Then identify the first relevant unchecked task, implement it, verify it, and check it off in `IMPLEMENTATION.md`. Update `PROJECT.md` when the change affects permanent architecture, SEO strategy, analytics strategy, copy rules, or business decisions. Keep temporary task progress in `IMPLEMENTATION.md`.
-
-If `IMPLEMENTATION.md` is missing, regenerate it from this file, the **Launch Checklist**, and the latest launch audit. Do not treat the checklist as a second source of truth, and do not block other work on a file that is not versioned.
+Then identify the authorized next task, implement only within board-approved scope, verify it, and update the backlog/checklist. Update `PROJECT.md` when the change affects permanent architecture, SEO strategy, analytics strategy, copy rules, or business decisions. Do not mark analytics, indexing, or completed bookings verified without evidence.
 
 ## Current Work
 
-**Pre-launch lead path.** The landing page strategy is in place: cost-focused hero, cost-only calculator, San Bernardino positioning, lightweight HTML/SCSS/JS. It cannot generate a qualified lead yet.
+**Post-launch growth.** The production site is live at `https://www.swipexthefee.com` (apex 301s to www). Homepage strategy remains: cost-focused hero, cost-only calculator, San Bernardino positioning, lightweight HTML/SCSS/JS, Calendly booking path.
 
-The decided scheduler URL is `https://calendly.com/vicbarrios24/30min` for every review CTA. `index.html`, `privacy.html`, and `terms.html` use that URL in the same tab. The homepage footer has no phone and no email. The legal pages do not either. The hero play button is gone. The right side of the hero is a static review card. The proof section is Mendoza's Feed and Supply and Barber & Beauty Salon, both in San Bernardino. Neither card has a photo. The Socorrito Store quote is off the page. Unanswered FAQ items are off the page. “No-obligation” means no duty to switch, not a free review. The hero trust line stays. The preferred origin is `https://www.swipexthefee.com`. Homepage canonical, Open Graph, Twitter, and schema URLs use that origin. Share image tags are removed. The meta description names the 30-minute statement review. `privacy.html` and `terms.html` have canonical tags on that origin. `robots.txt` allows `/` and points at `https://www.swipexthefee.com/sitemap.xml`. The sitemap lists the homepage, privacy page, and terms page. Google Analytics 4 (`G-LDMKLF3QVM`) is on those pages. Events in code: `page_view`, `booking_click`, `cta_click`, and `calculator_use`.
+The scheduler URL is `https://calendly.com/vicbarrios24/30min` for every review CTA (same tab). Footer and legal pages omit phone and email. Proof cards are Mendoza's Feed and Supply and Barber & Beauty Salon (San Bernardino). “No-obligation” means no duty to switch, not a free review. Canonical, Open Graph, Twitter, and schema URLs use the www origin. `robots.txt` and `sitemap.xml` cover the homepage and legal pages. GA4 `G-LDMKLF3QVM` is instrumented with `booking_click`, `cta_click`, and `calculator_use`. Account-level baselines (Realtime, key events, GSC indexing) are **not** treated as verified without exports.
 
-Clear that public page and connect a real scheduler before domain, GA4, and Search Console. Program-model claims stay deferred. The 2026-10-06 audit did not change site code. A 2026-10-14 launch audit also left the site code unchanged and recorded the ordered tasks in local `IMPLEMENTATION.md` when that file is present.
+Board priority (2026-12-02): expand foundation pages and organic visibility before detailed analytics or conversion-tracking upgrades. Phase 1 drafts and implementation plans are in `PHASE1_DELIVERABLES.md`. Execution order is `EXECUTION_BACKLOG.md`. Thank-you / `generate_lead` work stays deferred. Program-model claims stay deferred until verified.
 
-See **CRO Strategy** for the flow, lead-quality rules, and phases. See **Implementation Workflow** for how to use the local checklist.
+See **CRO Strategy** for the flow and lead-quality rules. See `AGENTS.md` for shared operating policy.
 
 ## Next Steps
 
-Do these first. Later phases are in **CRO Strategy**. The dated expansion plan is `GROWTH.md`. It sequences new pages, guides, local profiles, and outreach. It does not allow doorway pages, unverified claims, ads before a working booking path, a CRM, or a new framework. When `IMPLEMENTATION.md` is present, carry out the launch work from its first relevant unchecked task, and check tasks off there only after verification. The list below stays the permanent sequence.
+Post-launch priorities follow `EXECUTION_BACKLOG.md` and the dated expansion sequence in `GROWTH.md`. Do not allow doorway pages, unverified claims, ads before a mature booking path, a CRM, or a new framework. Preserve the live homepage conversion path.
 
-1. Write down the remaining facts for a real review: who the merchant talks to, and what they receive. Call length is 30 minutes. Phone and email are omitted. “No-obligation” means no duty to switch, not a free review.
-2. Unfinished public content is off the homepage: no placeholder phone or email, no hero video placeholder, and no temporary proof cards. The live proof cards are Mendoza's Feed and Supply and Barber & Beauty Salon. The Socorrito Store quote is off the page. `privacy.html` and `terms.html` describe the current website. Unanswered FAQ items are already off the page.
-3. The review CTAs now open `https://calendly.com/vicbarrios24/30min` in the same tab: hero, nav, calculator, how it works, the booking band, the final CTA, the sticky bar, and the footer. Confirm the Calendly event asks business type, monthly volume range, city, and statement yes/no. `#book` still explains the review. Complete one real test booking on a phone.
-4. Homepage canonical, Open Graph, Twitter, and schema URLs use `https://www.swipexthefee.com`. Share image tags are removed until a real image exists. `robots.txt` and `sitemap.xml` are in the repo, and the legal pages have canonical tags. Google Analytics 4 (`G-LDMKLF3QVM`) is on the public pages. `netlify.toml` publishes `site/` and 301s the apex host to `www`. Still to do: create the Netlify site without changing public DNS, set the primary domain to `www` and Force HTTPS, then after DNS mark `booking_click` as the GA4 key event, Search Console, and Lighthouse on the live URL. Confirm the live `/robots.txt` and `/sitemap.xml` after DNS. The apex host redirects to `www`.
-5. Get the first conversations from people SwipeX already knows or can meet locally. Record why they booked or did not. Use that before any headline test, video production, or ads.
+1. Finalize the existing About draft; collect minimum client facts for entity copy (reviewer identity/role, legal/DBA, relationship wording, office vs service-area). Phone and email stay omitted. “No-obligation” means no duty to switch, not a free review.
+2. After board authorization, implement `/about.html`, then statement-review, then San Bernardino merchant-services (if intent is distinct from the homepage), then initial guides and internal linking.
+3. Keep Calendly CTAs on `https://calendly.com/vicbarrios24/30min` (same tab). Confirm qualifying questions when convenient; do not block page expansion on that check.
+4. Maintain existing GA4 instrumentation. Defer detailed analytics exports, key-event verification work, and thank-you / `generate_lead` until traffic supports it or before paid ads. When new pages ship, update sitemap/canonicals and verify crawlability without inventing indexing results.
+5. Continue direct outreach for near-term bookings in parallel with foundation-page work. Record why owners booked or did not before headline tests, video, or ads.
 
-**After a working booking path:** the rest of the **Launch Checklist**. Real explainer video, verified testimonials, program-model copy, GBP only if eligible, LocalBusiness / FAQPage schema, and nearby-city pages only with real service proof. Paid ads only after a test booking and GA4 both work.
+**Still later:** program-model copy, GBP only if eligible, LocalBusiness / FAQPage schema, nearby-city pages only with real service proof, paid ads only after booking path maturity and measurement readiness.
 
 ## Launch Checklist
 
@@ -831,20 +831,22 @@ Ranked by impact on whether a business owner will book a qualified review.
 
 **Decided (2026-11-12):** `privacy.html` and `terms.html` describe the current website and stay linked from the footer. They omit phone and email. Google Analytics 4 is disclosed on the privacy page (2026-11-18). A lawyer has not reviewed them.
 
-**Decided (2026-11-13):** the production origin is `https://www.swipexthefee.com`. The apex, `https://swipexthefee.com`, redirects to `www`. Homepage canonical, Open Graph, Twitter, and schema URLs use that origin (2026-11-18). `privacy.html` and `terms.html` have canonical tags on that origin. `robots.txt` allows crawling and points at `sitemap.xml`, which lists those three pages. Share image tags are removed until a real image exists. Do not point public DNS at the site until the launch checks pass.
+**Decided (2026-11-13):** the production origin is `https://www.swipexthefee.com`. The apex, `https://swipexthefee.com`, redirects to `www`. Homepage canonical, Open Graph, Twitter, and schema URLs use that origin (2026-11-18). `privacy.html` and `terms.html` have canonical tags on that origin. `robots.txt` allows crawling and points at `sitemap.xml`, which lists those three pages. Share image tags are removed until a real image exists.
 
-**Highest impact (blocks a real lead):**
+**Decided (2026-12-02):** production site is live. Foundation readiness and SEO direction approved. `AGENTS.md` is shared policy. Website expansion precedes detailed analytics and thank-you/`generate_lead` work. San Bernardino first; stack and homepage conversion path preserved.
 
-- What does the owner receive on the 30-minute review, beyond a walkthrough of rates, fees, and volume? Call length is 30 minutes.
+**Highest impact (blocks publishable About / entity credibility):**
+
 - Who does the merchant talk to (name and role)?
+- What does the owner receive on the 30-minute review, beyond a walkthrough of rates, fees, and volume? Call length is 30 minutes.
+- Legal business name / DBA beyond SwipeX; public wording for agent / ISO / processor relationship?
+- Office visit vs service-area only; any public address; cities/counties actually served?
+
+**Still open (do not block unrelated page expansion):**
+
 - Are the Calendly qualifying questions set (business type, monthly volume range, city, statement yes/no)?
 - Minimum monthly card volume, if any? Any industries or volumes SwipeX will not take?
-
-**Needed before public launch:**
-
-- Production origin: `https://www.swipexthefee.com` (2026-11-13). The apex redirects to `www`. Canonical tags on the homepage, privacy page, and terms page use that origin. `robots.txt` and `sitemap.xml` are in the repo. Do not point public DNS until the launch checks pass.
-- GA4 measurement ID: `G-LDMKLF3QVM` (2026-11-18). `privacy.html` discloses the tag. Realtime and the `booking_click` key event are still open.
-- Google Search Console property and ownership method (Domain vs URL-prefix)?
+- GA4 Realtime / `booking_click` key-event confirmation and GSC ownership method — deferred detailed analysis until traffic supports it or before paid ads.
 - Does the GA4-only setup require a cookie consent banner for the jurisdictions you serve?
 
 **Affects offer strength, schema, and later SEO:**
@@ -869,6 +871,7 @@ Ranked by impact on whether a business owner will book a qualified review.
 
 ## Change Log
 
+- **2026-12-02** - Board approved foundation readiness, SEO direction, and `AGENTS.md`. Current Work / Next Steps updated for live-site growth: About-first expansion; detailed analytics and thank-you/`generate_lead` deferred. Execution order points at `EXECUTION_BACKLOG.md`.
 - **2026-11-24** - `booking_click` now sends on a beacon and holds a same-tab review click until the hit is queued, or 1.5 seconds, before opening Calendly. The link still works when `gtag` is missing.
 - **2026-11-20** - Added `GROWTH.md`, a dated plan for search, answer-engine discovery, and lead generation. No site code changed. Geographic Strategy, AI Search, CRO expansion, Next Steps, and Backlog now point at that file.
 - **2026-11-19** - Shortened both merchant quotes so the result is the first line. Each card labels the business type with San Bernardino. The quotation mark is a small accent.

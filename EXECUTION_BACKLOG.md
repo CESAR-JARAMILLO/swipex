@@ -1,144 +1,112 @@
-# Foundation readiness — updated 90-day roadmap & execution backlog
+# Execution backlog — post-foundation approval
 
 **Owner:** Dan (CEO)  
-**Date:** 2026-12-01  
-**Status:** Planning package for board review. No production implementation authorized by this document.
+**Updated:** 2026-12-02  
+**Status:** Foundation readiness package approved. Website expansion is the priority. Specific page builds still require board authorization. No production merges/deploys without board approval.
 
-**Inputs reviewed:** `PROJECT.md`, local `GROWTH.md` / `ONBOARDING_ASSESSMENT.md` (present on local main checkout; **not yet committed** to `origin/main`), Alex technical package, Morgan `SEO_FOUNDATION.md`, CEO questionnaire + analytics checklist.
-
----
-
-## 1. Operating posture (unchanged)
-
-1. Lock client facts and measurement baselines.  
-2. Outreach for near-term booked reviews (December channel).  
-3. Draft foundation pages and Learn guides claim-safely.  
-4. Publish small high-intent set only after fact lock + board approval.  
-5. Hold city pages, program-offer pages, ads, and framework changes until gates pass.
-
-Stack stays HTML / SCSS / vanilla JS → Netlify `site/`.
+**Inputs:** Board decision (foundation approval + growth execution authorization), `PROJECT.md`, `GROWTH.md`, `PHASE1_DELIVERABLES.md`, `SEO_FOUNDATION.md`, technical baseline and Phase 1 plans.
 
 ---
 
-## 2. Readiness snapshot (2026-12-01)
+## 1. Operating posture (board-approved)
 
-| Area | Status |
+1. Prioritize website expansion, organic visibility, business credibility, and qualified lead generation.
+2. Preserve homepage messaging, Calendly booking path, stack (HTML/SCSS/vanilla JS → Netlify `site/`), and existing analytics instrumentation.
+3. San Bernardino first; broader geography only with client verification.
+4. Defer detailed GA4/GSC performance analysis, analytics exports, and thank-you/`generate_lead` until sufficient traffic exists or before paid advertising.
+5. Do not treat deferred analytics or Calendly tracking configuration as blockers for unrelated website development.
+6. Retain basic tracking, sitemap, crawlability, and indexing verification when new pages ship.
+7. No additional comprehensive technical or SEO assessments. No Design hire. No paid ads yet.
+
+---
+
+## 2. Completed milestones
+
+| Milestone | Evidence |
 |---|---|
-| Live site / CTAs / calculator / build | Healthy (Alex baseline) |
-| Lighthouse mobile/desktop | Perf/A11y/SEO at or above launch bar; BP 96 (logo aspect nit) |
-| GA4 / GSC baselines | **Unverified** — board exports needed (`ANALYTICS_CHECKLIST.md`) |
-| Confirmed booking tracking | Not built — recommend thank-you + `generate_lead` (`BOOKING_TRACKING_OPTIONS.md`) |
-| Shared agent standards | Proposed `AGENTS.md` — needs board approval as policy |
-| SEO/content map | Ready (`SEO_FOUNDATION.md`) |
-| Client commercial facts | Open — use `CLIENT_QUESTIONNAIRE.md` |
-| Shared docs on origin/main | `.gitignore` allows GROWTH / ONBOARDING / IMPLEMENTATION; **files still untracked** on local main — board should commit or clarify |
+| Project onboarding / assessment | `ONBOARDING_ASSESSMENT.md` |
+| Growth plan | `GROWTH.md` |
+| Technical baseline | `TECHNICAL_BASELINE.md` |
+| Booking tracking options (deferred build) | `BOOKING_TRACKING_OPTIONS.md` |
+| SEO foundation / keyword map | `SEO_FOUNDATION.md` |
+| Foundation readiness package | `EXECUTION_BACKLOG.md` (prior revision) + board approval 2026-12-02 |
+| Phase 1 content drafts + implementation plans | `PHASE1_DELIVERABLES.md` |
+| Shared agent policy | `AGENTS.md` approved 2026-12-02 |
+| CEO→employee delegation verification | Board-confirmed; manual launch is expected |
+| Production site live | https://www.swipexthefee.com (apex → www); see `TECHNICAL_BASELINE.md` |
 
 ---
 
-## 3. Updated 90-day roadmap
+## 3. Publication / development priority order
 
-Aligned with GROWTH.md + ONBOARDING_ASSESSMENT.md; dated from **2026-12-01**.
+Use this sequence. Do not invent a second roadmap.
 
-### Days 0–14 (now → ~Dec 14) — Facts, baseline, drafts
+1. Review and finalize the existing About page draft  
+2. About page implementation (board-authorized build)  
+3. Statement review page  
+4. San Bernardino merchant services page (only if distinct from homepage intent)  
+5. Initial educational guides  
+6. Internal linking and navigation improvements  
+7. Sitemap updates and indexing verification  
+8. Industry-specific pages (verified business information only)  
+9. Broader geographic / service expansion (client-verified)  
+10. Advanced analytics and conversion optimization when enough data exists  
 
-| Work | Owner | Depends on | Effort | Impact |
+Do not prioritize minor Lighthouse polish over meaningful expansion and lead generation.
+
+---
+
+## 4. Active backlog
+
+### Ready now (docs / prep — no production HTML)
+
+| ID | Task | Owner | Acceptance | Notes |
 |---|---|---|---|---|
-| Client fact interview (questionnaire A1–A5, B7–B12, C13, C17) | Board + Dan | Client availability | Low | Unblocks About / GBP / claims |
-| GA4 + GSC + Calendly + Netlify export package | Board | Account access | Low | Measurement baseline |
-| Confirm Calendly questions + one test booking | Board / client | Calendly admin | Low | Lead quality |
-| About + statement-review + SB merchant-services **drafts** (unpublished) | Morgan | Partial facts OK if unknowns marked | Medium | Jan publish readiness |
-| Guides 1 + 5 outlines/drafts (education / Book companion) | Morgan | None for education-only | Medium | Answer-engine + outreach support |
-| Outreach list (~20) + conversation log start | Board / client-assisted | Optional fact sheet | Medium | December bookings |
-| Approve `AGENTS.md` as shared policy | Board | Review draft | Low | Consistent execution |
+| A1 | Finalize About draft for Eng handoff | Morgan → Dan review | Claim-safe; unknowns labeled or omitted; PROJECT.md voice | Uses existing `content/drafts/about.md` |
+| A2 | Client facts for About entity copy | Board + client | Answers for A1, B7–B11 (see `CLIENT_QUESTIONNAIRE.md`) | Minimum set identified in About readiness review |
+| A3 | First About implementation assignment for board approval | Dan | `ABOUT_IMPLEMENTATION_ASSIGNMENT.md` ready for board decision | **Submitted** — awaiting authorize / path choice |
+| A4 | Merge readiness docs (PR #3 + Morgan About branch) onto Eng base | Board | Employee readiness files available on build base | Do not recreate memos |
 
-**Success:** Written baselines (or explicit “no access”); fact sheet started; drafts in review; outreach log started. No production page ship required in this window.
+### Requires board authorization before build
 
-### Days 15–45 (~Dec 15 – Jan 30) — Entity + first publish
-
-| Work | Owner | Depends on | Effort | Impact |
+| ID | Task | Owner | Acceptance | Depends on |
 |---|---|---|---|---|
-| CEO claim/copy review of foundation drafts | Dan | Morgan drafts + fact lock | Low–Med | Quality gate |
-| Implement `/about.html`, `/statement-review.html`, `/merchant-services-san-bernardino.html` | Alex | Approved drafts + board merge approval | Medium | Entity + local commercial URLs |
-| Sitemap + index requests for new URLs | Alex | Pages live | Low | Indexing |
-| Homepage links to statement-review + About (keep one primary CTA) | Alex | Pages live | Low | Crawl/UX |
-| GBP / Bing / Apple if eligible | Dan + Morgan | Office vs service-area decision | Medium | Local presence |
-| Publish guides 5 → 1 → 2 (then 3–4) | Morgan draft → Alex build | Foundation live | Medium each | Learn/Book coverage |
-| Thank-you page + Calendly redirect + `generate_lead` (Option A) | Alex | Board approval + Calendly redirect support | Low–Med | True booking KPI |
+| B1 | Implement `/about.html` | Alex | Canonical, CTA same-tab, a11y smoke, sitemap when approved, build clean, no private docs in `site/` | Approved copy + board scope approval |
+| B2 | Implement `/statement-review.html` | Alex | Same technical bar as B1 | Approved draft + board approval |
+| B3 | Implement `/merchant-services-san-bernardino.html` | Alex | Distinct intent from homepage; same technical bar | Intent confirmed + approved draft + board approval |
+| B4 | Guides 1 and 5 HTML | Morgan draft → Alex build | Education-only claims; internal links | Foundation pages or concurrent board approval |
+| B5 | Nav + internal linking updates | Alex | Matches `content/INTERNAL_LINKING.md` | Pages live |
+| B6 | Sitemap + indexing verification for new URLs | Alex + board | Sitemap updated; crawl/index checks recorded without inventing GSC results | Pages live |
 
-**Success:** Three foundation URLs live and submitted; outreach continuing; GBP path decided (live / ineligible / deferred with reason).
+### Deferred (explicit)
 
-### Days 46–90 (~Feb) — Depth without spreading thin
-
-| Work | Owner | Depends on | Effort | Impact |
-|---|---|---|---|---|
-| Guides 6–9 as capacity allows | Morgan + Alex | GSC health on early URLs | Medium | Depth / Compare |
-| Salon + retail vertical pages | Morgan + Alex | Quote reconfirm | Medium | Proof-backed verticals |
-| Partner/bookkeeper intro asks | Board / client | Existing merchants | Low | Lead channel |
-| Monthly scoreboard (index, clicks, conversations, bookings, show rate) | Dan + Morgan | Baselines | Low | Decision quality |
-| Restaurant page / program-offer / city / ads | — | Explicit GROWTH.md gates | — | Hold |
-
----
-
-## 4. Prioritized backlog (board-ready tickets)
-
-### Can start without full client facts
-
-| ID | Task | Assignee | Acceptance criteria | Effort | Business impact |
-|---|---|---|---|---|---|
-| P0 | Board completes analytics export checklist | Board | Package per `ANALYTICS_CHECKLIST.md` dated | S | Unblocks measurement decisions |
-| P0 | Board/client completes priority questionnaire items | Board | Answers for reviewer, deliverable, DBA, program status, service-area/GBP, quote reuse | S | Unblocks publish |
-| P1 | Approve or revise `AGENTS.md` | Board | Policy decision recorded | S | Team consistency |
-| P1 | Draft About + statement-review + SB merchant-services (docs) | Morgan | Claim-checked; unknowns labeled; PROJECT.md voice | M | Ready for Eng |
-| P1 | Draft/outline guides 1 and 5 | Morgan | Education-only; CTA correct; no free/savings claims | M | Content runway |
-| P2 | Optional: logo aspect-ratio CSS/asset nit | Alex | BP image-aspect-ratio clean; no layout regression | S | Polish only |
-
-### Requires facts or board approval before build/publish
-
-| ID | Task | Assignee | Acceptance criteria | Effort | Business impact |
-|---|---|---|---|---|---|
-| P1 | Implement foundation trio on isolated branch | Alex | Canonicals, sitemap, CTAs, a11y smoke, build OK | M | SEO + entity |
-| P1 | Board approve merge/deploy of foundation pages | Board | Explicit approval | S | Production gate |
-| P2 | Thank-you + Calendly redirect + `generate_lead` | Alex | One completion event; no PII; `booking_click` not dual key event | M | True conversion KPI |
-| P2 | GBP path execution | Dan + Morgan | Eligible listing or written deferral | M | Local pack |
-| P3 | Salon + retail verticals | Morgan + Alex | Quote reconfirm; unique angle; no rate promises | M | Vertical intent |
-
-### Explicitly deferred
-
-- Multi-city pages; dual-pricing/cash-discount **offer** pages; paid media at scale; CRM/automation spend; framework migration; savings calculator math; public phone/email unless client reverses launch policy.
+| Item | Why deferred |
+|---|---|
+| Detailed GA4 / GSC performance analysis and export package | Minimal traffic; revisit when data exists or before ads |
+| Thank-you page + Calendly redirect + `generate_lead` | Conversion optimization later; preserve current Calendly path |
+| Multi-city pages | San Bernardino first; needs verified coverage |
+| Dual-pricing / cash-discount **offer** pages | Program model not confirmed |
+| Paid advertising | After traffic + booking path maturity |
+| Additional hiring / paid tools | Board-deferred |
+| Logo aspect-ratio nit | Polish only; not ahead of expansion |
+| Consent banner / Tag Manager / ad pixels | Unless board decides otherwise |
 
 ---
 
-## 5. Verification of completion criteria (this parent task)
+## 5. Role lanes (unchanged structure)
 
-| # | Deliverable | Location |
-|---|---|---|
-| 1 | Employee onboarding | Alex + Morgan tasked with mission, lanes, boundaries; both delivered and approved |
-| 2 | Client questionnaire | `CLIENT_QUESTIONNAIRE.md` |
-| 3 | Analytics checklist | `ANALYTICS_CHECKLIST.md` |
-| 4 | Technical baseline | `TECHNICAL_BASELINE.md` |
-| 5 | Booking tracking recommendations | `BOOKING_TRACKING_OPTIONS.md` |
-| 6 | Shared development standards | `AGENTS.md` (proposed) |
-| 7 | Keyword / intent map | `SEO_FOUNDATION.md` |
-| 8 | Updated roadmap + backlog | This file |
-
-**Related employee work:** Alex PR https://github.com/CESAR-JARAMILLO/swipex/pull/1 · Morgan branch `board/seo-foundation-keyword-map-and-content-p-e6d8df38`
+- **Dan:** Coordinate via this backlog; review employee work; prepare board-ready implementation scopes; track blockers.  
+- **Morgan:** Refine existing drafts; guides when publication nears; internal linking strategy; claim flags; no fabricated facts.  
+- **Alex:** Reusable page structure; implement only authorized pages; preserve analytics/calculator/Calendly; metadata/canonicals/sitemap; no thank-you tracking yet.
 
 ---
 
-## 6. Decisions requested from the board
+## 6. Decisions still needed from the board / client
 
-1. Approve this readiness package and backlog order (no implementation starts until you say so).  
-2. Approve/revise `AGENTS.md` as shared agent policy.  
-3. Commit (or explicitly keep local-only) `GROWTH.md`, `ONBOARDING_ASSESSMENT.md`, and `IMPLEMENTATION.md` now that `.gitignore` allows them — employees need a single source on `main`.  
-4. Return the analytics export package and schedule the client fact interview.  
-5. Confirm Calendly redirect capability before authorizing thank-you / `generate_lead` work.  
-6. Decide whether to merge Alex PR #1 and Morgan’s SEO branch into `main` as documentation-only, or fold via this foundation branch.
+1. Authorize the first website implementation assignment (About) after readiness review — or request changes.  
+2. Return minimum About client facts (reviewer identity/role, legal/DBA, agent/ISO/processor wording, office vs service-area, served cities).  
+3. Continue obtaining verified business information for later pages (program model, quote reuse, GBP eligibility).  
+4. Manually launch employee tasks when ready (`threadId` null until launch is expected).  
+5. Handle production merges and pushes when implementation PRs are approved.
 
----
-
-## 7. Recommended next assignments after board approval
-
-1. Morgan: foundation page drafts + guides 1/5 (doc only).  
-2. Board: facts + analytics exports (parallel).  
-3. Alex: standby for foundation implementation only after approved drafts + fact lock + merge approval.  
-4. Dan: claim review and backlog grooming; no Design hire yet.
+Detailed analytics exports and Calendly completion tracking remain deferred and must not block About / foundation page progress.
